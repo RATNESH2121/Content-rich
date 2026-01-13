@@ -10,6 +10,8 @@ export interface BlogPost {
   authorImageUrl: string;
   date: string;
   content?: string; // HTML or Markdown content
+  updatedDate?: string;
+  reviewedBy?: string;
 }
 
 export interface TreatmentGuide {
